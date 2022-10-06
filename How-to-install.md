@@ -18,7 +18,7 @@ add below to your `pom.xml`
               <artifactItems>
                 <artifactItem>
                   <groupId>vavi</groupId>
-                  <artifactId>vvavi-image-jpegxl</artifactId>
+                  <artifactId>vavi-image-jpegxl</artifactId>
                   <type>dylib</type>
                   <overWrite>false</overWrite>
                   <outputDirectory>${project.build.testOutputDirectory}</outputDirectory>
